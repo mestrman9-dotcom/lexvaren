@@ -1,0 +1,15 @@
+{
+  "id": "eoy2026",
+  "start": "2026-12-03T04:00:00Z",
+  "end": "2026-12-04T04:00:00Z",
+  "platforms": "android,ios",
+  "art": "https://mestrman9-dotcom.github.io/lexvaren/offer_art.png",
+  "texts": [
+    { "lang": "ar", "eyebrow": "عرض نهاية 2026", "title": "لمدة 24 ساعة فقط", "body": "الفصل بـ {chapter}، والقصة كاملة بفصولها الثلاثة بـ {story}.", "button": "اطّلع على العرض", "later": "لاحقًا" },
+    { "lang": "en", "eyebrow": "END-OF-2026 OFFER", "title": "24 HOURS ONLY", "body": "A chapter for {chapter}. The full story, all three chapters, for {story}.", "button": "SEE THE OFFER", "later": "LATER" },
+    { "lang": "fr", "eyebrow": "OFFRE DE FIN 2026", "title": "24 HEURES SEULEMENT", "body": "Un chapitre à {chapter}. L'histoire complète, les trois chapitres, à {story}.", "button": "VOIR L'OFFRE", "later": "PLUS TARD" },
+    { "lang": "es", "eyebrow": "OFERTA DE FIN DE 2026", "title": "SOLO 24 HORAS", "body": "Un capítulo por {chapter}. La historia completa, los tres capítulos, por {story}.", "button": "VER LA OFERTA", "later": "MÁS TARDE" },
+    { "lang": "tr", "eyebrow": "2026 YIL SONU FIRSATI", "title": "SADECE 24 SAAT", "body": "Bir bölüm {chapter}. Üç bölümün tamamı, tüm hikâye {story}.", "button": "FIRSATI GÖR", "later": "SONRA" },
+    { "lang": "pt-BR", "eyebrow": "OFERTA DE FIM DE 2026", "title": "SÓ 24 HORAS", "body": "Um capítulo por {chapter}. A história completa, os três capítulos, por {story}.", "button": "VER A OFERTA", "later": "DEPOIS" }
+  ]
+}
