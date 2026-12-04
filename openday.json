@@ -1,8 +1,8 @@
 {
   "on": true,
   "platforms": "android,ios",
-  "windows": [ { "start": "2026-12-04T07:00:00Z", "end": "2026-12-05T08:00:00Z" } ],
-  "weekly": { "day": 5, "startHourUtc": 7, "hours": 24 },
+  "windows": [ { "start": "2026-12-04T13:00:00Z", "end": "2026-12-05T13:00:00Z" } ],
+  "weekly": { "day": 5, "startHourUtc": 13, "hours": 24 },
   "texts": [
     { "lang": "ar", "notice": "اليوم المفتوح — جميع الفصول مفتوحة اليوم" },
     { "lang": "en", "notice": "OPEN DAY — EVERY CHAPTER IS OPEN TODAY" },
