@@ -1,16 +1,49 @@
 {
   "on": true,
   "platforms": "android,ios",
-  "windows": [ { "start": "2026-12-04T13:00:00Z", "end": "2026-12-05T13:00:00Z" } ],
-  "weekly": { "day": 5, "startHourUtc": 13, "hours": 24 },
+  "windows": [
+    {
+      "start": "2026-12-04T13:00:00Z",
+      "end": "2026-12-05T13:00:00Z"
+    }
+  ],
+  "weekly": {
+    "day": 5,
+    "startHourUtc": 13,
+    "hours": 24
+  },
   "texts": [
-    { "lang": "ar", "notice": "اليوم المفتوح — جميع الفصول مفتوحة اليوم" },
-    { "lang": "en", "notice": "OPEN DAY — EVERY CHAPTER IS OPEN TODAY" },
-    { "lang": "fr", "notice": "JOURNÉE OUVERTE — TOUS LES CHAPITRES SONT OUVERTS AUJOURD'HUI" },
-    { "lang": "es", "notice": "DÍA ABIERTO — TODOS LOS CAPÍTULOS ABIERTOS HOY" },
-    { "lang": "tr", "notice": "AÇIK GÜN — BUGÜN TÜM BÖLÜMLER AÇIK" },
-    { "lang": "pt-BR", "notice": "DIA ABERTO — TODOS OS CAPÍTULOS ABERTOS HOJE" },
-    { "lang": "de", "notice": "OFFENER TAG — HEUTE SIND ALLE KAPITEL OFFEN" },
-    { "lang": "it", "notice": "GIORNATA APERTA — OGGI TUTTI I CAPITOLI SONO APERTI" }
+    {
+      "lang": "ar",
+      "notice": "الجمعة يوم مفتوح\nجميع الفصول والقصة كاملة مفتوحة للجميع\nحتى يوم السبت الساعة 4 العصر بتوقيت السعودية"
+    },
+    {
+      "lang": "en",
+      "notice": "FRIDAY IS OPEN DAY\nEVERY CHAPTER AND THE FULL STORY ARE OPEN TO EVERYONE\nUNTIL SATURDAY AT 13:00 GMT"
+    },
+    {
+      "lang": "fr",
+      "notice": "LE VENDREDI, C'EST JOURNÉE OUVERTE\nTOUS LES CHAPITRES ET L'HISTOIRE COMPLÈTE SONT OUVERTS À TOUS\nJUSQU'À SAMEDI 13:00 GMT"
+    },
+    {
+      "lang": "es",
+      "notice": "EL VIERNES ES DÍA ABIERTO\nTODOS LOS CAPÍTULOS Y LA HISTORIA COMPLETA ESTÁN ABIERTOS PARA TODOS\nHASTA EL SÁBADO A LAS 13:00 GMT"
+    },
+    {
+      "lang": "tr",
+      "notice": "BU CUMA AÇIK GÜN\nTÜM BÖLÜMLER VE HİKÂYENİN TAMAMI ŞU AN HERKESE AÇIK\nCUMARTESİ SAAT 13:00 GMT'YE KADAR"
+    },
+    {
+      "lang": "pt-BR",
+      "notice": "SEXTA É DIA ABERTO\nTODOS OS CAPÍTULOS E A HISTÓRIA COMPLETA ESTÃO ABERTOS PARA TODOS\nATÉ SÁBADO ÀS 13:00 GMT"
+    },
+    {
+      "lang": "de",
+      "notice": "FREITAG IST OFFENER TAG\nALLE KAPITEL UND DIE GANZE GESCHICHTE SIND FÜR ALLE OFFEN\nBIS SAMSTAG 13:00 UHR GMT"
+    },
+    {
+      "lang": "it",
+      "notice": "IL VENERDÌ È GIORNATA APERTA\nTUTTI I CAPITOLI E LA STORIA COMPLETA SONO APERTI A TUTTI\nFINO A SABATO ALLE 13:00 GMT"
+    }
   ]
 }
