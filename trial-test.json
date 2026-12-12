@@ -1,4 +1,11 @@
 {
-  "ios": { "on": true, "minutes": 20, "product": "sa.lexaly.lexvaren.trial" },
-  "android": { "on": true, "minutes": 20 }
+  "ios": {
+    "on": true,
+    "minutes": 5,
+    "product": "sa.lexaly.lexvaren.trial"
+  },
+  "android": {
+    "on": true,
+    "minutes": 5
+  }
 }
