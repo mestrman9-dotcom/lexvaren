@@ -1,6 +1,6 @@
 {
   "on": true,
-  "platforms": "android,ios",
+  "platforms": "ios",
   "windows": [
     {
       "start": "2026-12-04T13:00:00Z",
