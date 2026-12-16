@@ -22,73 +22,14 @@
     },
     {
       "lang": "en",
-      "eyebrow": "COMING SOON",
-      "sub": "Lexaly's world in one place",
-      "title": "THE LEX VAREN STORE",
-      "body": "Collectibles from LEX's world. Sign up now to be among the first, or join as a verified seller.",
-      "button": "SIGN UP NOW",
-      "button2": "BECOME A VERIFIED GENERAL SELLER",
-      "later": "LATER"
-    },
-    {
-      "lang": "fr",
-      "eyebrow": "BIENTÔT",
-      "sub": "L'univers Lexaly en un seul endroit",
-      "title": "LA BOUTIQUE LEX VAREN",
-      "body": "Des objets de collection du monde de LEX. Inscrivez-vous pour être parmi les premiers, ou devenez vendeur agréé.",
-      "button": "S'INSCRIRE",
-      "button2": "DEVENIR VENDEUR GÉNÉRAL AGRÉÉ",
-      "later": "PLUS TARD"
-    },
-    {
-      "lang": "es",
-      "eyebrow": "PRÓXIMAMENTE",
-      "sub": "El mundo de Lexaly en un solo lugar",
-      "title": "LA TIENDA LEX VAREN",
-      "body": "Coleccionables del mundo de LEX. Regístrate ya para ser de los primeros, o únete como vendedor verificado.",
-      "button": "REGÍSTRATE",
-      "button2": "SÉ VENDEDOR GENERAL VERIFICADO",
-      "later": "MÁS TARDE"
-    },
-    {
-      "lang": "tr",
-      "eyebrow": "YAKINDA",
-      "sub": "Lexaly dünyası tek bir yerde",
-      "title": "LEX VAREN MAĞAZASI",
-      "body": "LEX'in dünyasından koleksiyon ürünleri. İlklerden olmak için şimdi kaydol ya da onaylı satıcı ol.",
-      "button": "ŞİMDİ KAYDOL",
-      "button2": "ONAYLI GENEL SATICI OL",
-      "later": "SONRA"
-    },
-    {
-      "lang": "pt-BR",
-      "eyebrow": "EM BREVE",
-      "sub": "O mundo da Lexaly em um só lugar",
-      "title": "A LOJA LEX VAREN",
-      "body": "Colecionáveis do mundo de LEX. Cadastre-se agora para estar entre os primeiros, ou seja um vendedor verificado.",
-      "button": "CADASTRE-SE",
-      "button2": "SEJA VENDEDOR GERAL VERIFICADO",
-      "later": "DEPOIS"
-    },
-    {
-      "lang": "de",
-      "eyebrow": "DEMNÄCHST",
-      "sub": "Die Welt von Lexaly an einem Ort",
-      "title": "DER LEX-VAREN-SHOP",
-      "body": "Sammlerstücke aus LEX' Welt. Jetzt registrieren und zu den Ersten gehören, oder verifizierter Verkäufer werden.",
-      "button": "JETZT REGISTRIEREN",
-      "button2": "ALLGEMEINER VERKÄUFER WERDEN",
-      "later": "SPÄTER"
-    },
-    {
-      "lang": "it",
-      "eyebrow": "PRESTO",
-      "sub": "Il mondo di Lexaly in un unico posto",
-      "title": "IL NEGOZIO LEX VAREN",
-      "body": "Oggetti da collezione dal mondo di LEX. Iscriviti ora per essere tra i primi, o diventa venditore verificato.",
-      "button": "ISCRIVITI ORA",
-      "button2": "DIVENTA VENDITORE GENERALE",
-      "later": "PIÙ TARDI"
+      "eyebrow": "",
+      "sub": "",
+      "title": "",
+      "body": "\n<color=#faa847>ﺲ</color><color=#f8a04f>ﻜ</color><color=#f69757>ﻴ</color><color=#f48f5f>ﻟ</color> <color=#f07e6f>ﺔ</color><color=#ee7677>ﺒ</color><color=#ec6e7f>ﻌ</color><color=#eb6587>ﻠ</color><color=#e95d8f>ﻟ</color> <color=#df539f>ﻲ</color><color=#d454a7>ﻤ</color><color=#c955af>ﺳ</color><color=#be56b7>ﺮ</color><color=#b357bf>ﻟ</color><color=#a957c6>ﺍ</color> <color=#9359d6>ﻲ</color><color=#885ade>ﻋ</color><color=#7d5be6>ﺍ</color><color=#745fea>ﺮ</color><color=#6c6ae5>ﻟ</color><color=#6574e1>ﺍ</color> <color=#5689d8>ﻲ</color><color=#4e93d3>ﻟ</color><color=#479ecf>ﺎ</color><color=#3fa8ca>ﺴ</color><color=#38b2c6>ﻜ</color><color=#30bdc1>ﻴ</color><color=#29c7bd>ﻟ</color>",
+      "button": "ﺮﺠﺘﻤﻟﺍ ﻞﺧﺩﺍ",
+      "button2": "ﺪﻤﺘﻌﻣ ﻊﺋﺎﺒﻛ ﻢﻀﻧﺍ",
+      "later": "ﺎﻘﺣﻻ",
+      "art": "https://mestrman9-dotcom.github.io/lexvaren/promo_art_lexaly_ltr.png"
     }
   ]
 }
